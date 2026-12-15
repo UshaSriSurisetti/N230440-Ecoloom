@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>ECOLOOM | Weaving a Greener Tomorrow</title>
 
-    <link rel="icon" href="images/logo.png">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
     <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Header and Navigation -->
-    <header>
+    <!-- HEADER AND NAVIGATION -->
+    <header class="header" id="home">
+
         <nav class="navbar">
-            <a href="#home" class="logo">ECOLOOM 🌿</a>
+
+            <a href="#home" class="logo">
+                <img src="images/logo.jpeg" alt="ECOLOOM Logo">
+                <span>ECOLOOM 🌿</span>
+            </a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
@@ -27,249 +38,341 @@
             </ul>
 
             <div class="nav-actions">
+
                 <span id="cart-count">Cart (0)</span>
-                <button id="theme-toggle" type="button">🌙</button>
+
+                <button id="theme-toggle" type="button"
+                    aria-label="Toggle dark mode">
+                    🌙
+                </button>
+
             </div>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <!-- Hero Section -->
-        <section id="home" class="hero">
+        <!-- HERO SECTION -->
+        <section class="hero">
+
             <div class="hero-content">
-                <p id="greeting"></p>
+
+                <p id="greeting" class="greeting"></p>
 
                 <h1>ECOLOOM</h1>
 
-                <p>Weaving a Greener Tomorrow</p>
+                <h2>Weaving a Greener Tomorrow 🌿</h2>
 
-                <a href="#products" class="cta-button">Shop Now</a>
+                <p>
+                    Fresh organic vegetables and sustainable reusable
+                    bags for a healthier and greener lifestyle.
+                </p>
+
+                <a href="#products" class="btn">
+                    Shop Now
+                </a>
+
             </div>
 
             <div class="hero-image">
-                <img src="images/hero.jpg"
-                     alt="Fresh organic vegetables and reusable shopping bags">
+
+                <img
+                    src="images/hero.jpeg"
+                    alt="Fresh organic vegetables and reusable shopping bags">
+
             </div>
+
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="about">
-            <h2>About ECOLOOM</h2>
 
-            <p>
-                ECOLOOM is a sustainable lifestyle brand that brings together
-                fresh organic vegetables and eco-friendly reusable shopping bags.
-                Our goal is to encourage people to make greener choices and
-                contribute to a healthier planet.
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about section-padding">
+
+            <div class="section-heading">
+
+                <h2>About ECOLOOM</h2>
+
+                <p>
+                    Growing a greener future, one choice at a time.
+                </p>
+
+            </div>
+
+            <p class="about-description">
+
+                ECOLOOM is a sustainable lifestyle brand that brings
+                together fresh organic vegetables and eco-friendly
+                reusable shopping bags. Our goal is to encourage
+                healthier living while reducing plastic waste.
+
             </p>
+
 
             <h3>Why Choose Us?</h3>
 
-            <ul>
-                <li>Fresh and organic vegetables.</li>
-                <li>Eco-friendly reusable shopping bags.</li>
-                <li>Quality products at affordable prices.</li>
-                <li>Committed to reducing plastic waste.</li>
+            <ul class="why-list">
+
+                <li>Fresh and quality organic vegetables.</li>
+
+                <li>Environment-friendly reusable bags.</li>
+
+                <li>Affordable and transparent pricing.</li>
+
+                <li>Encouraging a sustainable lifestyle.</li>
+
             </ul>
+
 
             <h3>How It Works</h3>
 
-            <ol>
+            <ol class="steps-list">
+
                 <li>Explore our products.</li>
-                <li>Choose your favourite products.</li>
-                <li>Place your enquiry or order.</li>
+
+                <li>Select your favourite products.</li>
+
+                <li>Contact us to place your enquiry.</li>
+
             </ol>
+
         </section>
 
-        <!-- Products Section -->
-        <section id="products" class="products">
-            <h2>Our Products</h2>
 
-            <p>Choose natural products and make sustainable choices.</p>
+        <!-- PRODUCTS SECTION -->
+        <section id="products" class="products section-padding">
 
+            <div class="section-heading">
+
+                <h2>Our Products</h2>
+
+                <p>
+                    Choose natural. Choose sustainable.
+                </p>
+
+            </div>
+
+            <!-- Product cards are generated using JavaScript -->
             <div id="product-container" class="product-grid">
-                <!-- Product cards will be generated using JavaScript -->
+
             </div>
 
             <p id="cart-message" aria-live="polite"></p>
+
         </section>
 
-        <!-- Pricing Section -->
-        <section id="pricing" class="pricing">
-            <h2>Our Price List</h2>
 
-            <p>Explore our affordable and eco-friendly products.</p>
+        <!-- PRICING SECTION -->
+        <section id="pricing" class="pricing section-padding">
 
-            <table>
-                <caption>ECOLOOM Product Price List</caption>
+            <div class="section-heading">
 
-                <thead>
-                    <tr>
-                        <th scope="col">S.No</th>
-                        <th scope="col">Product Name</th>
-                        <th scope="col">Category</th>
-                        <th scope="col">Price</th>
-                    </tr>
-                </thead>
+                <h2>Our Price List</h2>
 
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Organic Tomatoes</td>
-                        <td>Vegetables</td>
-                        <td>₹60 / kg</td>
-                    </tr>
+                <p>Simple and affordable pricing.</p>
 
-                    <tr>
-                        <td>2</td>
-                        <td>Fresh Spinach</td>
-                        <td>Vegetables</td>
-                        <td>₹30 / bunch</td>
-                    </tr>
+            </div>
 
-                    <tr>
-                        <td>3</td>
-                        <td>Organic Carrots</td>
-                        <td>Vegetables</td>
-                        <td>₹50 / kg</td>
-                    </tr>
+            <div class="table-container">
 
-                    <tr>
-                        <td>4</td>
-                        <td>Cotton Tote Bag</td>
-                        <td>Reusable Bags</td>
-                        <td>₹149</td>
-                    </tr>
+                <table>
 
-                    <tr>
-                        <td>5</td>
-                        <td>Jute Shopping Bag</td>
-                        <td>Reusable Bags</td>
-                        <td>₹199</td>
-                    </tr>
+                    <caption>
+                        ECOLOOM Product Price List
+                    </caption>
 
-                    <tr>
-                        <td>6</td>
-                        <td>Reusable Produce Bag</td>
-                        <td>Reusable Bags</td>
-                        <td>₹99</td>
-                    </tr>
-                </tbody>
-            </table>
+                    <thead>
+
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Organic Tomatoes</td>
+                            <td>1 kg</td>
+                            <td>₹60</td>
+                        </tr>
+
+                        <tr>
+                            <td>Fresh Spinach</td>
+                            <td>1 Bunch</td>
+                            <td>₹30</td>
+                        </tr>
+
+                        <tr>
+                            <td>Organic Carrots</td>
+                            <td>1 kg</td>
+                            <td>₹50</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cotton Tote Bag</td>
+                            <td>1 Piece</td>
+                            <td>₹149</td>
+                        </tr>
+
+                        <tr>
+                            <td>Jute Shopping Bag</td>
+                            <td>1 Piece</td>
+                            <td>₹199</td>
+                        </tr>
+
+                        <tr>
+                            <td>Reusable Produce Bag</td>
+                            <td>1 Piece</td>
+                            <td>₹99</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
-        <!-- Find Us Section -->
-        <section id="find-us" class="find-us">
-            <h2>Find Us</h2>
 
-            <p>
-                Explore Nuzvid and discover the beauty of sustainable living
-                with ECOLOOM.
-            </p>
+        <!-- FIND US SECTION -->
+        <section id="find-us" class="find-us section-padding">
+
+            <div class="section-heading">
+
+                <h2>Find Us - Serving Nuzvid & Nearby Areas</h2>
+
+                <p>
+                    Explore our location.
+                </p>
+
+            </div>
 
             <div class="map-container">
+<div class="map-container">
                 <iframe
-                    src="https://www.openstreetmap.org/export/embed.html?bbox=80.80%2C16.05%2C80.90%2C16.12&layer=mapnik"
-                    title="Map showing the Nuzvid area"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=80.80%2C16.77%2C80.88%2C16.85&layer=mapnik"
+                    title="Map showing Nuzvid location"
                     loading="lazy">
                 </iframe>
+
             </div>
+
         </section>
 
-        <!-- Contact / Order Enquiry Section -->
-        <section id="contact" class="contact">
-            <h2>Contact Us</h2>
 
-            <p>
-                Have a question or want to order our products?
-                Send us an enquiry!
-            </p>
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact section-padding">
+
+            <div class="section-heading">
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    Have a question? Send us an enquiry.
+                </p>
+
+            </div>
+
 
             <form id="contact-form">
 
                 <div class="form-group">
+
                     <label for="name">Your Name</label>
+
                     <input
                         type="text"
                         id="name"
                         name="name"
                         placeholder="Enter your name"
                         required>
+
                 </div>
 
+
                 <div class="form-group">
+
                     <label for="email">Email Address</label>
+
                     <input
                         type="email"
                         id="email"
                         name="email"
                         placeholder="Enter your email"
                         required>
+
                 </div>
 
+
                 <div class="form-group">
+
                     <label for="message">Your Message</label>
+
                     <textarea
                         id="message"
                         name="message"
                         rows="5"
-                        placeholder="Write your enquiry here"
+                        placeholder="Write your message"
                         required></textarea>
+
                 </div>
 
-                <button type="submit" class="submit-button">
-                    Send Enquiry
+
+                <button type="submit" class="btn">
+                    Send Enquiry to our mail
                 </button>
 
                 <p id="form-message" aria-live="polite"></p>
 
             </form>
 
-            <p class="email-link">
-                Email:
-                <a href="mailto:your-email@example.com">
-                    Send us an email
-                </a>
-            </p>
 
             <div class="social-links">
-                <a href="https://www.instagram.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
+
+                <h3>Connect With Us</h3>
+
+                <a href="https://www.instagram.com/koushik__kalyan?lqvp=bjFudmF3N3o0ZTdp"
+                    target="_blank"
+                    rel="noopener noreferrer">
                     Instagram
                 </a>
 
-                <a href="https://www.linkedin.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    LinkedIn
-                </a>
-
-                <a href="https://github.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub
-                </a>
             </div>
 
         </section>
 
     </main>
 
-    <!-- Footer Section -->
+
+    <!-- FOOTER -->
     <footer class="footer">
-git sta
+
         <p>
             &copy; <span id="current-year"></span> ECOLOOM.
             All Rights Reserved.
         </p>
 
-        <p>Weaving a Greener Tomorrow 🌿</p>
+        <p>
+            Weaving a Greener Tomorrow 🌿
+        </p>
 
-        <a href="#home" class="back-to-top-link">Back to Top ↑</a>
+        <a href="#home">Back to Top ↑</a>
 
     </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" type="button"
+        aria-label="Back to top">
+        ↑
+    </button>
+
 
 </body>
 </html>
