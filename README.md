@@ -1,79 +1,101 @@
-ECOLOOM – Weaving a Greener Tomorrow 🌿
+ECOLOOM – Weaving a Greener Tomorrow 
 
 Student Details
 
-- Student Name: Usha Sri Surisetti
+- Name: Usha Sri Surisetti
 - College ID: N230440
+- Project Name: ECOLOOM
 
-1. Brand Overview
+About the Brand
 
-- Brand Name: ECOLOOM
-- Tagline: Weaving a Greener Tomorrow
+ECOLOOM is an eco-friendly lifestyle brand that promotes sustainable living through fresh organic vegetables and reusable shopping bags.
 
-ECOLOOM is an eco-friendly brand that promotes sustainable living by offering reusable shopping bags and fresh organic vegetables.
+Our goal is to encourage healthier choices while reducing plastic waste.
 
-2. Products
+Products
 
-Our products include:
+- Organic Tomatoes – ₹60
+- Fresh Spinach – ₹30
+- Organic Carrots – ₹50
+- Cotton Tote Bag – ₹149
+- Jute Shopping Bag – ₹199
+- Reusable Produce Bag – ₹99
 
-Product| Price
-Organic Tomatoes (1 kg)| ₹60
-Fresh Spinach (1 bunch)| ₹30
-Organic Carrots (1 kg)| ₹50
-Cotton Tote Bag| ₹149
-Jute Shopping Bag| ₹199
-Reusable Produce Bag| ₹99
+Prices are illustrative.
 
-Note: Prices are illustrative.
-
-3. Target Customers
-
-- Environment-conscious individuals
-- Families interested in fresh vegetables
-- Customers looking for reusable shopping bags
-- People interested in sustainable lifestyles
-
-4. Colour Palette
-
-Colour| Hex Code
-Forest Green| "#245C43"
-Sage Green| "#8BAF72"
-Cream| "#F7F4E9"
-Earth Brown| "#A77B52"
-Dark Green| "#183C2C"
-
-5. Technologies Used
+Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
+- Font Awesome CDN
+- Google Fonts CDN
 - Git and GitHub
 
-6. Website Features
+Website Features
+
+Lab 1 Features
 
 - Responsive navigation bar
+- About section
 - Product cards
-- Add-to-cart functionality
-- Dark and light theme
-- Contact and enquiry form
-- Responsive design
+- Add to Cart functionality
+- Product pricing table
+- Dark mode
+- Contact form validation
+- Map integration
+- Responsive website design
 
-7. Project Structure
+Lab 2 Features
+
+- HTML audio players
+- Music On/Off control
+- Local HTML video player
+- Embedded YouTube video
+- OpenStreetMap iframe
+- Alert, Confirm and Prompt functions
+- Inline, Internal and External CSS
+- Inline, Internal and External JavaScript
+- Font Awesome CDN integration
+- Google Fonts CDN integration
+
+Project Structure
 
 ECOLOOM/
 │
 ├── index.html
+├── README.md
+│
 ├── CSS/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
+│
 ├── images/
-├── screenshots/
-│   ├── desktop.png
-│   └── mobile.png
-└── README.md
+│
+├── audio/
+│   ├── ecoloom-nature.mp3
+│   └── ecoloom-ecology.mp3
+│
+├── videos/
+│   └── organic-farming.mp4
+│
+└── screenshots/
+    ├── desktop.png
+    └── mobile.png
 
-8. Screenshots
+Media Files
+
+The project includes two audio tracks and one local video.
+
+- "ecoloom-nature.mp3" – Nature instrumental music.
+- "ecoloom-ecology.mp3" – Ecology and green energy music.
+- "organic-farming.mp4" – Organic farming video.
+
+A YouTube video is also embedded in the Media section.
+
+Screenshots:
 
 ## Screenshots
 
@@ -82,3 +104,8 @@ ECOLOOM/
 
 ### Mobile View
 ![Mobile Screenshot](screenshots/mobile.png)
+
+Conclusion:
+ECOLOOM promotes sustainable living through an interactive and responsive website developed using HTML, CSS and JavaScript.
+
+The project demonstrates multimedia integration, JavaScript interactions, responsive design and external resources to create an engaging user experience.
