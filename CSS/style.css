@@ -1,0 +1,437 @@
+/* ==============================
+   1. CSS VARIABLES
+============================== */
+
+:root {
+    --primary: #245C43;
+    --accent: #8BAF72;
+    --background: #F7F4E9;
+    --text: #183C2C;
+    --card-bg: #FFFFFF;
+    --earth: #A77B52;
+    --border: #DCE5D5;
+    --shadow: rgba(24, 60, 44, 0.12);
+}
+
+/* Dark Theme Variables */
+
+body.dark {
+    --primary: #8BAF72;
+    --accent: #A7C98D;
+    --background: #17251D;
+    --text: #F7F4E9;
+    --card-bg: #24382C;
+    --earth: #C49A70;
+    --border: #3D5947;
+    --shadow: rgba(0, 0, 0, 0.3);
+}
+
+
+/* ==============================
+   2. GENERAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   3. HEADER AND NAVBAR
+============================== */
+
+header {
+    background-color: var(--primary);
+    color: white;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+#cart-count {
+    font-weight: bold;
+}
+
+#theme-toggle {
+    background-color: var(--accent);
+    color: #183C2C;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   4. BUTTONS
+============================== */
+
+button,
+.btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background-color: var(--earth);
+    transform: translateY(-3px);
+}
+
+
+/* ==============================
+   5. HERO SECTION
+============================== */
+
+#home {
+    min-height: 80vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+#home h1 {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 1.1rem;
+}
+
+#home img {
+    width: 45%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px var(--shadow);
+    object-fit: cover;
+}
+
+
+/* ==============================
+   6. ABOUT SECTION
+============================== */
+
+#about {
+    background-color: var(--card-bg);
+}
+
+#about ul,
+#about ol {
+    margin: 15px 0 20px 30px;
+}
+
+#about li {
+    padding: 5px 0;
+}
+
+
+/* ==============================
+   7. PRODUCTS SECTION
+============================== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px var(--shadow);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h3,
+.product-card p {
+    padding: 0 15px;
+    margin-top: 12px;
+}
+
+.product-card .price {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.product-card button {
+    margin: 15px;
+}
+
+
+/* ==============================
+   8. PRICING TABLE
+============================== */
+
+#pricing {
+    background-color: var(--card-bg);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: var(--background);
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 12px;
+}
+
+th,
+td {
+    border: 1px solid var(--border);
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+}
+
+tr:hover {
+    background-color: var(--border);
+}
+
+
+/* ==============================
+   9. FIND US SECTION
+============================== */
+
+#find-us {
+    text-align: center;
+}
+
+#find-us iframe {
+    width: 100%;
+    max-width: 800px;
+    height: 350px;
+    border: none;
+    border-radius: 12px;
+}
+
+
+/* ==============================
+   10. CONTACT SECTION
+============================== */
+
+#contact {
+    background-color: var(--card-bg);
+}
+
+#contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+#contact-form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background-color: var(--background);
+    color: var(--text);
+    font-size: 1rem;
+}
+
+#contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact-form button {
+    margin-top: 15px;
+}
+
+#form-message {
+    margin-top: 15px;
+}
+
+#contact a {
+    color: var(--primary);
+    margin-right: 15px;
+}
+
+
+/* ==============================
+   11. FOOTER
+============================== */
+
+footer {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+
+/* ==============================
+   12. BACK TO TOP
+============================== */
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    display: none;
+    border-radius: 50px;
+}
+
+
+/* ==============================
+   13. RESPONSIVE DESIGN
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    section {
+        padding: 45px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    #home img {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+    #find-us iframe {
+        height: 280px;
+    }
+}
